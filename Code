@@ -1,0 +1,30 @@
+# Defining all the operations
+def add(x,y):
+    return x+y
+def sub(x,y):
+    return x-y
+def multi(x,y):
+    return x*y
+def divi(x,y):
+    if y==0:
+        return "Error: Cannot divide by zero"
+    return x/y
+
+# Operation Selection 
+print("Select Operation:")
+print("1. Add\n 2. Subtract\n 3. Multiply\n 4. Division\n")
+choice=input("Enter your choice:")
+num1=float(input("Enter first number:"))
+num2=float(input("Enter second number:"))
+
+#Operations using switch case statement
+if choice=='1':
+    print("Sum of {num1} and {num2} =",add(num1,num2))
+elif choice=='2':
+    print("Subtract of {num1} and {num2} =",sub(num1,num2))
+elif choice=='3':
+    print("Multiply of {num1} and {num2} =",multi(num1,num2))
+elif choice=='4':
+    print("Division of {num1} by {num2} =",divi(num1,num2))
+else:
+    print("Invalid input, choose from (1 to 4)")
