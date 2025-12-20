@@ -19,12 +19,12 @@ num2=float(input("Enter second number:"))
 
 #Operations using switch case statement
 if choice=='1':
-    print("Sum of {num1} and {num2} =",add(num1,num2))
+    print(f"Sum of {num1} and {num2} =",add(num1,num2))
 elif choice=='2':
-    print("Subtract of {num1} and {num2} =",sub(num1,num2))
+    print(f"Subtract of {num1} and {num2} =",sub(num1,num2))
 elif choice=='3':
-    print("Multiply of {num1} and {num2} =",multi(num1,num2))
+    print(f"Multiply of {num1} and {num2} =",multi(num1,num2))
 elif choice=='4':
-    print("Division of {num1} by {num2} =",divi(num1,num2))
+    print(f"Division of {num1} by {num2} =",divi(num1,num2))
 else:
     print("Invalid input, choose from (1 to 4)")
